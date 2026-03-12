@@ -6,9 +6,9 @@ dotenv.config();
 export const connectDB = async () => {
   try {
     await mongoose.connect(process.env.MONGODB_URI);
-    console.log("✅ MongoDB conectado exitosamente");
+    console.log("MongoDB conectado exitosamente");
   } catch (error) {
-    console.error("❌ Error conectando a MongoDB:", error.message);
+    console.error("Error conectando a MongoDB:", error.message);
     process.exit(1);
   }
 };
