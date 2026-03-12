@@ -1,0 +1,25 @@
+{
+  "name": "arquitectura-peliculas",
+  "version": "1.0.0",
+  "description": "Arquitectura limpia para gestión de películas",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "clean-architecture",
+    "peliculas"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "mongoose": "^8.23.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
